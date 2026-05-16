@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SCIENCE TARGETER</title>
+</head>
+<body style="font-family:Arial;padding:20px;">
+
+<h1>SCIENCE TARGETER™</h1>
+
+<input id="title" placeholder="Paper Title" style="padding:8px;width:300px;" />
+<br><br>
+
+<button onclick="generate()">Generate Paper</button>
+
+<pre id="out" style="margin-top:20px;white-space:pre-wrap;"></pre>
+
+<script>
+function generate() {
+  const title = document.getElementById("title").value;
+
+  document.getElementById("out").innerText =
+`${title || "SCIENCE PAPER"}
+
+1. What is photosynthesis?
+A) Plants making food
+B) Digestion
+C) Respiration
+
+2. Force is measured in?
+A) Newtons
+B) Kilograms
+C) Litres
+
+SECTION B:
+Explain the water cycle.
+`;
+}
+</script>
+
+</body>
+</html>
